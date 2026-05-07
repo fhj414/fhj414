@@ -17,6 +17,8 @@ AI Engineer | Frontend Architect | FullStack Builder 🚀
 
 # 🧠 About Me
 
+https://www.fuhaojun.com/ (home page)
+
 🚀 7+ years in software engineering (Frontend → FullStack → AI)
 
 🧑‍💻 Architecting **high-performance frontend systems & complex business platforms**
